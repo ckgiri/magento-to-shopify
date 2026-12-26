@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Magento to Shopify. Move your products and keep your Google traffic.">
+  <rect width="1200" height="360" rx="16" fill="#3a2115"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="60" y="140" font-size="56" font-weight="700" fill="#fff">Magento</text>
+    <text x="60" y="204" font-size="56" font-weight="700" fill="#fff">to Shopify</text>
+    <text x="60" y="258" font-size="23" fill="#ecd5c6">Move your products and</text>
+    <text x="60" y="290" font-size="23" fill="#ecd5c6">keep your Google traffic</text>
+    <g font-size="19">
+      <text x="480" y="62" font-size="17" fill="#f0a57a">Magento</text><text x="860" y="62" font-size="17" fill="#8fdcae">Shopify</text>
+      <g fill="#5a3726"><rect x="480" y="76" width="290" height="52" rx="8"/><rect x="480" y="142" width="290" height="52" rx="8"/><rect x="480" y="208" width="290" height="52" rx="8"/><rect x="480" y="274" width="290" height="52" rx="8"/></g>
+      <g fill="#1d5a3c"><rect x="860" y="76" width="290" height="52" rx="8"/><rect x="860" y="142" width="290" height="52" rx="8"/><rect x="860" y="208" width="290" height="52" rx="8"/><rect x="860" y="274" width="290" height="52" rx="8"/></g>
+      <g fill="#fff"><text x="498" y="108">Configurable product</text><text x="498" y="174">Category</text><text x="498" y="240">Attribute</text><text x="498" y="306">/linen-shirt.html</text>
+      <text x="878" y="108">Product with variants</text><text x="878" y="174">Collection</text><text x="878" y="240">Metafield</text><text x="878" y="306">/products/linen-shirt</text></g>
+      <g stroke="#ecd5c6" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M786 102h56m-10-8l10 8-10 8"/><path d="M786 168h56m-10-8l10 8-10 8"/><path d="M786 234h56m-10-8l10 8-10 8"/><path d="M786 300h56m-10-8l10 8-10 8"/></g>
+    </g>
+  </g>
+</svg>
